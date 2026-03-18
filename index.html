@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AreUS</title>
+    <link rel="icon" type="image/png" href="icon.png">
+
+
+    <!-- Privacy -->
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex,nofollow">
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="logo">Are<span>US</span></h1>
+    <p class="privacy-note">No tracking. No history. No logs.</p>
+
+    <!-- Search -->
+    <div class="search-pill">
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Search anonymously..."
+            autocomplete="off"
+            spellcheck="false"
+        >
+        <div class="divider"></div>
+        <button id="searchBtn" aria-label="Search">
+            <i data-feather="search"></i>
+        </button>
+    </div>
+
+    <!-- Suggestions (kept empty, no CORS) -->
+    <div id="suggestions"></div>
+
+    <!-- Results (not used in redirect mode) -->
+    <div id="results"></div>
+</div>
+
+<!-- Bottom-left buttons -->
+<div class="corner-buttons">
+    <div class="corner-btn" data-panel="settings"><i data-feather="settings"></i></div>
+    <div class="corner-btn" data-panel="about"><i data-feather="info"></i></div>
+    <div class="corner-btn" data-panel="announcements"><i data-feather="bell"></i></div>
+</div>
+
+<!-- Panels -->
+<div class="overlay" id="overlay"></div>
+
+<div class="panel" id="settings">
+    <h2>Settings</h2>
+    <p>No settings. Privacy is default.</p>
+</div>
+
+<div class="panel" id="about">
+    <h2>About AreUS</h2>
+    <p>AreUS is a privacy-first search interface. No tracking. No storage.</p>
+</div>
+
+<div class="panel" id="announcements">
+    <h2>Announcements</h2>
+    <p>No announcements.</p>
+</div>
+
+<!-- Bottom-right Chrome pill -->
+<div class="chrome-pill">
+    <img
+        src="https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.png"
+        alt="Chrome"
+    >
+    <span>AreUS will soon be released as a Chrome mod</span>
+</div>
+
+<script src="script.js"></script>
+<script>
+    feather.replace();
+</script>
+</body>
+</html>
